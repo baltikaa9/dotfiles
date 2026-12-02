@@ -148,6 +148,11 @@
     "dock": "bottom",
   },
   "agent": {
+    "commit_message_model": {
+      "provider": "openai-subscribed",
+      "model": "gpt-6.2-sol",
+      "enable_thinking": false
+    },
     "threads_sidebar": {
       "position": "right",
     },
@@ -316,7 +321,7 @@
       "provider": "openai-subscribed",
       "model": "gpt-6.2-sol",
     },
-    "default_profile": "ask",
+    "default_profile": "write",
   },
   "ui_font_size": 16.0,
   "buffer_font_size": 14.0,
